@@ -17,7 +17,7 @@ function clearError(id) {
     document.getElementById(id).classList.remove("invalid");
 }
 
-// ===== Submit =====
+// ==== Submit ====
 form.addEventListener("submit", function (e) {
     e.preventDefault();
     success.style.display = "none";
