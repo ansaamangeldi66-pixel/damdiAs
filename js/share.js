@@ -1,5 +1,6 @@
 // share.js — валидация формы + счётчик символов
 
+
 const form = document.getElementById("recipeForm");
 const success = document.getElementById("success");
 const instructionsField = document.getElementById("instructions");
