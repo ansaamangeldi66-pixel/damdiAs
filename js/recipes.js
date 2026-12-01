@@ -1,5 +1,6 @@
 // recipes.js — карточкалар, іздеу, сүзгі және модальды терезе
 //карточкалардан керек рецепті тез табу
+//кейбір карточкаларға рецепттер жақын арада қосылады
 
 const list = document.getElementById("recipeList");
 const searchInput = document.getElementById("search");
